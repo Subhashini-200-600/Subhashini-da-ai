@@ -1,20 +1,26 @@
-<<<<<<< HEAD
-# <Your Name> - PCGAI Data & GenAI Portfolio
+# PCGAI Data & GenAI Portfolio
 
-Daily work, module projects and capstone from the PCGAI program.
+Welcome to my internship learning portfolio.
 
-| Module | Project | Link |
-|---|---|---|
-| Excel | | |
-| SQL | | |
-| Statistics | | |
-| Power BI | | |
-| Python | | |
-| Machine Learning | | |
-| GenAI | | |
-| Capstone | | |
+This repository contains my daily work, module-wise learning activities, projects, and capstone work from the PCGAI program.
 
-Progress log: [daily-log.md](daily-log.md)
-=======
-# Subhashini-da-ai
->>>>>>> origin/main
+## Modules
+
+| Module | Project Folder |
+|---|---|
+| Excel | `01-excel` |
+| SQL | `02-sql` |
+| Statistics | `03-statistics` |
+| Power BI | `04-power-bi` |
+| Python | `05-python` |
+| Machine Learning | `06-machine-learning` |
+| GenAI | `07-genai` |
+| Capstone | `capstone` |
+
+## Progress Log
+
+Check `daily-log.md` for my daily learning progress.
+
+## Repository
+
+This repository is maintained as part of my internship learning journey.
