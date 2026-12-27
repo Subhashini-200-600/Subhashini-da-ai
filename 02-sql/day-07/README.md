@@ -1,4 +1,4 @@
-# Day 07 — Concepts in My Own Words
+# Day 01 — Concepts in My Own Words
 
 ## 1. SQL vs MySQL vs RDBMS vs MySQL Workbench
 
