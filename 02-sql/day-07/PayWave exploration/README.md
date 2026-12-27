@@ -1,42 +1,42 @@
-\# Day 3 — PayWave Kochi Region
+# Day 3 — PayWave Kochi Region
 
 
 
-\*\*Dataset ID:\*\* T23
+**Dataset ID:** T23
 
 
 
-\*\*Type:\*\* Type 5
+**Type:** Type 5
 
 
 
-\*\*Project:\*\* PayWave Kochi Region
+**Project:** PayWave Kochi Region
 
 
 
-\## PayWave Business Story
+## PayWave Business Story
 
 
 
-1\. A user downloads the PayWave app and registers. Their details are stored in the users table.
+1. A user downloads the PayWave app and registers. Their details are stored in the users table.
 
 
 
-2\. A shop joins PayWave as a merchant. Its details are stored in the merchants table.
+2. A shop joins PayWave as a merchant. Its details are stored in the merchants table.
 
 
 
-3\. When a user pays a shop using a QR code, the payment details are stored in the transactions table.
+3. When a user pays a shop using a QR code, the payment details are stored in the transactions table.
 
 
 
-4\. If the user receives cashback through a campaign, the campaign details are linked using the campaigns table.
+4. If the user receives cashback through a campaign, the campaign details are linked using the campaigns table.
 
 
 
-5\. If the user requests a refund, the refund details are stored in the refunds table and linked to the original transaction.
+5. If the user requests a refund, the refund details are stored in the refunds table and linked to the original transaction.
 
 
 
-6\. PayWave analyses these tables to understand payment success, GMV, refunds, cashback and customer retention.
+6. PayWave analyses these tables to understand payment success, GMV, refunds, cashback and customer retention.
 
